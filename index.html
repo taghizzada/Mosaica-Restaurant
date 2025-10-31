@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mosaica - Coming Soon to Warsaw</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="script.js" />
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="assets/icon/apple-touch-icon.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/icon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="assets/icon/favicon-16x16.png"
+    />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body class="bg-gray-900 text-white antialiased">
+    <!-- Background Image Container -->
+    <div class="fixed inset-0 w-full h-full z-0">
+      <!-- Background Image -->
+      <img
+        src="assets/img/meals.png"
+        alt="A vibrant spread of international foods on a table"
+        class="w-full h-full object-cover"
+        onerror="this.style.display='none'; document.body.style.backgroundColor='#111827';"
+      />
+
+      <!-- Blur Overlay -->
+      <div class="absolute inset-0 bg-black/30 backdrop-blur-sm"></div>
+    </div>
+
+    <!-- Content Container -->
+    <div class="relative z-10 flex flex-col min-h-screen p-6">
+      <!-- Main Content Area -->
+      <main
+        class="flex-grow flex flex-col items-center justify-center text-center"
+      >
+        <!-- Main Heading -->
+        <h1
+          class="text-7xl sm:text-9xl font-bold mb-4 text-white drop-shadow-lg"
+        >
+          MOSAICA
+        </h1>
+        <p class="text-lg sm:text-xl text-gray-200 mb-8 max-w-2xl">
+          An international culinary experience for everyone's mouth taste.
+        </p>
+
+        <!-- Opening Date & Location -->
+        <div class="mb-10">
+          <h2
+            class="text-3xl sm:text-4xl font-semibold text-red-500 mb-3 drop-shadow-[0_0_2px_#000] drop-shadow-[0_0_5px_#ef4444]"
+          >
+            OPENING JANUARY 2026
+          </h2>
+          <div
+            class="flex justify-center items-center gap-2 text-lg text-white-400"
+          >
+            <!-- Map Pin Icon -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-geo-alt-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"
+              />
+            </svg>
+            <span class="text-2xl">Warsaw, Poland</span>
+          </div>
+        </div>
+
+        <!-- Signup Form Area -->
+        <div
+          class="w-full max-w-md bg-black/50 backdrop-blur-sm p-8 rounded-2xl shadow-2xl border border-white/10"
+        >
+          <!-- Success Message (Hidden by default) -->
+          <div id="success-message" class="hidden text-center mb-4">
+            <h3 class="text-2xl font-semibold mb-3 text-green-400">
+              Thank You!
+            </h3>
+            <p class="text-gray-200">You're on the list! We'll see you soon.</p>
+          </div>
+
+          <!-- Signup Form -->
+          <form id="signup-form">
+            <h3 class="text-2xl font-semibold mb-4 text-white">
+              Be the First to Know!
+            </h3>
+            <p class="text-gray-200 mb-6">
+              Sign up for our app launch list and get a
+              <strong
+                class="text-red-500 drop-shadow-[0_0_1px_#000] drop-shadow-[0_0_3px_#ef4444]"
+                >20% OFF coupon</strong
+              >
+              for your first visit.
+            </p>
+
+            <div class="flex flex-col gap-4">
+              <input
+                type="email"
+                id="email-input"
+                placeholder="Enter your email address"
+                required
+                class="w-full p-4 rounded-lg text-gray-900 bg-white/90 placeholder-gray-500 focus:outline-none focus:ring-4 focus:ring-red-500/50 transition-all"
+              />
+
+              <button
+                type="submit"
+                id="submit-button"
+                class="w-full p-4 rounded-lg bg-red-600 text-white font-bold text-lg hover:bg-red-500 focus:outline-none focus:ring-4 focus:ring-red-500/50 transform hover:scale-105 transition-all duration-300 border-2 border-black shadow-[0_0_10px_#dc2626] hover:shadow-[0_0_15px_#ef4444]"
+              >
+                Get My Coupon
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Menu Teaser -->
+        <div class="mt-12 mb-20">
+          <p class="text-lg text-gray-300">
+            P.S. Get ready for our signature...
+          </p>
+          <h3
+            class="text-3xl text-red-500 font-semibold mt-2 drop-shadow-[0_0_2px_#000] drop-shadow-[0_0_5px_#ef4444]"
+          >
+            Global Tasting Platter
+          </h3>
+        </div>
+      </main>
+
+      <!-- Footer Socials -->
+      <footer class="w-full text-center text-gray-200 py-6">
+        <div class="flex gap-6 justify-center">
+          <!-- Simple placeholder links -->
+
+          <a href="#" class="hover:text-red-400 transition-colors">Instagram</a>
+
+          <a href="#" class="hover:text-red-400 transition-colors">Facebook</a>
+
+          <a href="#" class="hover:text-red-400 transition-colors">TikTok</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
